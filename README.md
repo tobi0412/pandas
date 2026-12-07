@@ -37,17 +37,6 @@ its way towards this goal.
 - [Discussion and Development](#discussion-and-development)
 - [Contributing to pandas](#contributing-to-pandas)
 
-### From file to analysis
-
-```mermaid
-flowchart TD
-    Source["CSV, JSON or Parquet"] --> IO["Readers in pandas.io"]
-    IO --> Frame["DataFrame with labeled rows and columns"]
-    Frame --> Ops["Select, join or group by label"]
-    Ops --> Result["Series or DataFrame"]
-    Result --> Write["Write results to a file"]
-```
-
 ## Main Features
 Here are just a few of the things that pandas does well:
 
